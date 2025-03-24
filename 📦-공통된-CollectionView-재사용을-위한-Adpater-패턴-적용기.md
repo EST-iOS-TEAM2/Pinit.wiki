@@ -206,6 +206,17 @@ DiffableDatasource 쓰면 collectionView나 TableView에 datasource 설정 안�
 ***
 
 ### ✍️ 요약
+
+#### 어댑터 패턴이 더 적합한 경우
+- 데이터 모델이 다양한 화면에서 공유되며, 동일한 UI구성이 반복될 때
+- 한 번 만든 Cell, Adapter로 다양한 ViewController에서 재사용하려는 경우
+- ViewController가 너무 많은 역할을 갖고 있을 때 책임 분리가 필요할 경우
+
+#### 서브클래싱이 더 적합한 경우
+- UI가 단순하고 하나의 화면에만 특화된 로직일 때
+- 구현이 직관적이고 빠르게 끝나야 할 때
+- 재사용보단 캡슐화된 형태로 독립적인 구성이 필요할 때
+
 항목 | Adapter 패턴 | UICollectionView 서브클래싱
 -- | -- | --
 책임 분리 | ✅ VC의 역할을 명확히 분리 (DataSource, Delegate 외부로) | ❌ 대부분 VC 안에 뷰와 데이터 로직이 섞이기 쉬움
