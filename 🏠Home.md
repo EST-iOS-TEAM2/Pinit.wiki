@@ -1,4 +1,3 @@
-# 🏠Home
 [🏃🏻‍♂️노션 팀페이지](https://www.notion.so/kut7728/2-UIKit-1a7a988b89d780f9bb0bd0f228d9d747?pvs=4)
 
 ## Document
