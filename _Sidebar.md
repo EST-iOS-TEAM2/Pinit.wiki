@@ -11,3 +11,4 @@
 - [📦 공통된 CollectionView 재사용을 위한 Adpater 패턴 적용기](https://github.com/kut7728/Pinit/wiki/📦-공통된-CollectionView-재사용을-위한-Adpater-패턴-적용기)
 - [🗓 FSCalender 라이브러리 사용하기](https://github.com/kut7728/Pinit/wiki/🗓%EF%B8%8F-FSCalender-라이브러리-사용하기)
 - [🛜 Moya를 이용한 Network fetch](https://github.com/kut7728/Pinit/wiki/🛜-Moya를-이용한-Network-fetch)
+- [☝️커스텀 바텀시트 구현 PanGesture 로 바텀시트 같은 UI 만들기](https://github.com/kut7728/Pinit/wiki/☝%EF%B8%8F커스텀-바텀시트-구현----PanGesture-로-바텀시트-같은-UI-만들기)
