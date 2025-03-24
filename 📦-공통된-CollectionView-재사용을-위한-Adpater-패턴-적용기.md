@@ -282,3 +282,8 @@ final class PinCollectionViewAdapter<T: CollectionData>: NSObject, UICollectionV
     }
 }
 ```
+
+## 진짜 마지막 짧은 요약!!
+
+- 서브클래싱은 구현 편의에 유리하고, 어댑터는 역할 분리와 재사용에 유리하다.
+- 둘 다 “완전한 분리”는 아니며 트레이드오프가 존재한다.
