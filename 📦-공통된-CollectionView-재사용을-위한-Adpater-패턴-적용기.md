@@ -219,3 +219,55 @@ DiffableDatasource 쓰면 collectionView나 TableView에 datasource 설정 안�
 ### 결론
 - **단기 프로젝트 또는 간단한 개발에는:** 서브클래싱이 빠르고 직관적임
 - **장기 유지보수, 확장이 필요할때:** Adapter 패턴이 명확한 책임 분리와 재사용성 확보 측면에서 유리함
+
+
+## 확장 적용 예시 코드!
+일단 알아보기 쉽게 사용하는 방법 및 구성을 샘플로 작성해봤다!
+```swift
+protocol CollectionData{
+    var title: String { get set }
+}
+
+struct A: CollectionData {
+    var title: String
+    var age: Int
+}
+
+struct B: CollectionDifference {
+    var title: String
+    var height: Double
+}
+
+class ViewController: UIViewController {
+    var collectionView: UICollectionView = UICollectionView()
+    var adapter: PinCollectionViewAdapter<A>
+    var coordinator: HomeCoordinator?
+    
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        
+        adapter = PinCollectionViewAdapter<A>(collectionView: collectionView, cellProvider: { collectionView, indexPath, data in
+            guard let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "cell", for: indexPath)
+            else { return UICollectionViewCell() }
+            return cell
+        })
+    }
+}
+
+final class PinCollectionViewAdapter<T: CollectionData>: NSObject, UICollectionViewDataSource {
+    var data: [T] = []
+    var cellProvider: (UICollectionView, IndexPath, T) -> UICollectionViewCell
+        
+    init(
+        collectionView: UICollectionView,
+        cellProvider: @escaping (UICollectionView, IndexPath, T) -> UICollectionViewCell
+    ) {
+        self.cellProvider = cellProvider
+                
+    }
+        
+    func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
+        cellProvider(collectionView, indexPath, data[indexPath.row])
+    }
+}
+```
