@@ -1,3 +1,7 @@
+[@JustHm](https://github.com/justhm)
+
+## 맵킷 사용해보자!
+
 Mapkit의 기본기능만을 활용해 어노테이션 + 클러스터를 구현했다.
 
 <img src="https://github.com/user-attachments/assets/3e6edf63-5949-42e4-8a20-bfd159e90145" width="300"/></br>
