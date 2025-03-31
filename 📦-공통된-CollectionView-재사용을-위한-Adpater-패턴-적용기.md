@@ -244,7 +244,7 @@ struct A: CollectionData {
     var age: Int
 }
 
-struct B: CollectionDifference {
+struct B: CollectionData {
     var title: String
     var height: Double
 }
